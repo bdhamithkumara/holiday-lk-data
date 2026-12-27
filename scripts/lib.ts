@@ -58,8 +58,13 @@ export function validateYear(value: unknown, expectedYear: number, release = fal
     for (const ref of [...Object.values(categories), ...amendments.map((a) => a.source)]) {
       if (!sourceIds.has(ref)) errors.push(`${id}: source "${ref}" is not listed in sources`);
     }
+    const moves = amendments.filter((a) => a.action === "moved");
     for (const { previousDate: before } of amendments) {
       if (before !== undefined && !isRealDate(before)) errors.push(`${id}: ${before} is not a real date`);
+    }
+    // Each move ends where the next one starts. The last one ends at the current date.
+    for (const [i, { previousDate: before }] of moves.entries()) {
+      if (before === (moves[i + 1]?.previousDate ?? date)) errors.push(`${id}: moved from ${before} to the same date`);
     }
     if ((status === "cancelled") !== (amendments.at(-1)?.action === "cancelled")) {
       errors.push(`${id}: status and the last amendment disagree about whether it is cancelled`);

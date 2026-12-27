@@ -67,6 +67,15 @@ test("keeps amendments consistent with status", () => {
   rejects((f) => (f.holidays[0].amendments = [{ source: "gazette-test", action: "moved" }]), /previousDate/);
 });
 
+test("a move must change the date, but may later be reversed", () => {
+  const move = (previousDate: string) => ({ source: "gazette-test", action: "moved" as const, previousDate });
+  rejects((f) => (f.holidays[0].amendments = [move("2099-01-10")]), /moved from 2099-01-10 to the same date/);
+  rejects((f) => (f.holidays[0].amendments = [move("2099-01-09"), move("2099-01-09")]), /to the same date/);
+  const reversed = sample();
+  reversed.holidays[0]!.amendments = [move("2099-01-10"), move("2099-01-11")];
+  assert.deepEqual(validateYear(reversed, 2099), []);
+});
+
 test("rejects duplicate ids and a wrong file name", () => {
   rejects((f) => (f.holidays[1].id = f.holidays[0].id), /used twice/);
   assert.match(validateYear(sample(), 2098).join(), /named 2098\.json/);
