@@ -119,6 +119,14 @@ test("loadYears reports problems across files and refuses an empty release", () 
     writeFileSync(join(dir, "2099.json"), JSON.stringify(sample(2099)));
     writeFileSync(join(dir, "2100.json"), JSON.stringify(sample(2100)));
     assert.deepEqual(loadYears(dir, true).errors, []);
+    const past = sample(2000);
+    past.review.checkedBy = null;
+    writeFileSync(join(dir, "2000.json"), JSON.stringify(past));
+    assert.deepEqual(loadYears(dir, true).errors, []);
+    const future = sample(2100);
+    future.review.checkedBy = null;
+    writeFileSync(join(dir, "2100.json"), JSON.stringify(future));
+    assert.match(loadYears(dir, true).errors.join(), /2100\.json: .*second person/);
     const clash = sample(2100);
     clash.sources[0]!.number = "9999/02";
     clash.holidays[0]!.id = "2099-one";

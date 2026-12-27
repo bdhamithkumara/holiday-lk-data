@@ -77,6 +77,7 @@ export function validateYear(value: unknown, expectedYear: number, release = fal
   return errors;
 }
 
+/** With release, the current and later years must be checked. Past years no longer block a release. */
 export function loadYears(dataDir: string, release = false): LoadResult {
   const files: YearFile[] = [];
   const errors: string[] = [];
@@ -95,7 +96,8 @@ export function loadYears(dataDir: string, release = false): LoadResult {
       errors.push(`${name}: not valid JSON (${(error as Error).message})`);
       continue;
     }
-    const problems = validateYear(value, Number(name.slice(0, 4)), release);
+    const year = Number(name.slice(0, 4));
+    const problems = validateYear(value, year, release && year >= new Date().getFullYear());
     errors.push(...problems.map((p) => `${name}: ${p}`));
     if (problems.length > 0) continue;
 
