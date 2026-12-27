@@ -76,6 +76,21 @@ test("a move must change the date, but may later be reversed", () => {
   assert.deepEqual(validateYear(reversed, 2099), []);
 });
 
+test("a special holiday can use a circular, but must say why and for whom", () => {
+  const withCircular = (f: any) => {
+    f.sources.push({ id: "circular-test", type: "circular", number: "30/2098", issued: "2098-11-27", title: "Test", url: "https://example.com/c" });
+    f.holidays[0].categories = { public: "circular-test" };
+  };
+  const special = sample();
+  withCircular(special);
+  special.holidays[0]!.special = { reason: "Storm", appliesTo: "Government offices" };
+  assert.deepEqual(validateYear(special, 2099), []);
+  assert.deepEqual(combine([special]).holidays[0]?.special, { reason: "Storm", appliesTo: "Government offices" });
+  rejects(withCircular, /must have "special"/);
+  rejects((f) => (f.holidays[0].special = { reason: "Storm" }), /appliesTo/);
+  rejects((f) => { withCircular(f); delete f.sources[2].number; }, /number/);
+});
+
 test("rejects duplicate ids and a wrong file name", () => {
   rejects((f) => (f.holidays[1].id = f.holidays[0].id), /used twice/);
   assert.match(validateYear(sample(), 2098).join(), /named 2098\.json/);

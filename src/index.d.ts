@@ -8,8 +8,8 @@ export interface Names {
 
 export interface Source {
   id: string;
-  type: "gazette" | "labour-department";
-  /** Gazette number, for example "2438/22". Always present for a gazette. */
+  type: "gazette" | "circular" | "labour-department";
+  /** Notice number, for example "2438/22". Always present for a gazette or circular. */
   number?: string;
   issued: string;
   title: string;
@@ -25,6 +25,13 @@ export interface Amendment {
   note?: string;
 }
 
+/** A one-off holiday announced at short notice, for example for a storm. */
+export interface Special {
+  reason: string;
+  /** Exactly who the notice covers, for example "Government offices". */
+  appliesTo: string;
+}
+
 export interface Holiday {
   id: string;
   /** Calendar date in Sri Lanka, YYYY-MM-DD. */
@@ -34,6 +41,8 @@ export interface Holiday {
   /** Who gets the day off, and the id of the source that says so. */
   categories: Partial<Record<Category, string>>;
   status: "active" | "cancelled";
+  /** Missing for normal yearly holidays. */
+  special?: Special;
   amendments?: Amendment[];
 }
 

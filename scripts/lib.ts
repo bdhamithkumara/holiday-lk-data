@@ -39,6 +39,7 @@ export function validateYear(value: unknown, expectedYear: number, release = fal
   if (release && review.checkedBy === null) errors.push("review.checkedBy is empty: a second person must check this year");
 
   const sourceIds = new Set<string>();
+  const circulars = new Set(sources.filter((s) => s.type === "circular").map((s) => s.id));
   for (const source of sources) {
     if (sourceIds.has(source.id)) errors.push(`source id "${source.id}" is used twice`);
     sourceIds.add(source.id);
@@ -47,7 +48,7 @@ export function validateYear(value: unknown, expectedYear: number, release = fal
 
   const holidayIds = new Set<string>();
   let previousDate = "";
-  for (const { id, date, categories, status, amendments = [] } of holidays) {
+  for (const { id, date, categories, status, special, amendments = [] } of holidays) {
     if (holidayIds.has(id)) errors.push(`holiday id "${id}" is used twice`);
     holidayIds.add(id);
     if (!isRealDate(date)) errors.push(`${id}: ${date} is not a real date`);
@@ -57,6 +58,9 @@ export function validateYear(value: unknown, expectedYear: number, release = fal
 
     for (const ref of [...Object.values(categories), ...amendments.map((a) => a.source)]) {
       if (!sourceIds.has(ref)) errors.push(`${id}: source "${ref}" is not listed in sources`);
+    }
+    if (!special && Object.values(categories).some((ref) => circulars.has(ref))) {
+      errors.push(`${id}: a holiday declared by a circular must have "special" with its reason and who it covers`);
     }
     const moves = amendments.filter((a) => a.action === "moved");
     for (const { previousDate: before } of amendments) {

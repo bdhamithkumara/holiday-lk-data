@@ -1,6 +1,6 @@
 # Adding or correcting a holiday
 
-1. Open the official Gazette or Labour Department notice. Do not copy dates from news sites or other calendars.
+1. Open the official Gazette, ministry circular or Labour Department notice. Do not copy dates from news sites or other calendars.
 2. Edit `data/<year>.json`. Add the notice under `sources`, then point each category to its id.
 3. Put your name in `review.enteredBy` and set `review.checkedBy` to `null`.
 4. Run `pnpm check` and open a pull request.
@@ -35,6 +35,19 @@
   ]
 }
 ```
+
+## Special holidays
+
+Use `special` for a one-off holiday announced at short notice, for example for a storm:
+
+```json
+"categories": { "public": "circular-30-2098" },
+"special": { "reason": "Severe weather", "appliesTo": "Government offices" }
+```
+
+- Add it only after an official Gazette or circular is published. For a circular, use the source type `circular`.
+- List only the categories the notice names. A holiday for government offices is not a bank or mercantile holiday.
+- Do not add school closures or special leave for individuals.
 
 ## Rules
 
