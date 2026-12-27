@@ -13,6 +13,14 @@
       "issued": "2025-05-27",
       "title": "Public and Bank Holidays for the Year 2026",
       "url": "https://documents.gov.lk/view/extra-gazettes/2025/5/2438-22_E.pdf"
+    },
+    {
+      "id": "gazette-2485-14",
+      "type": "gazette",
+      "number": "2485/14",
+      "issued": "2026-04-21",
+      "title": "Order under Section 10 (1) (b) of the Holidays Act, No. 29 of 1971",
+      "url": "https://documents.gov.lk/api/content-file-proxy?file=%2Fextra-gazette-content%2F2485-14_E_1784568143.pdf"
     }
   ],
   "holidays": [
@@ -221,7 +229,6 @@
       },
       "poya": false,
       "categories": {
-        "public": "gazette-2438-22",
         "bank": "gazette-2438-22"
       },
       "status": "active"
@@ -255,6 +262,28 @@
         "bank": "gazette-2438-22"
       },
       "status": "active"
+    },
+    {
+      "id": "2026-day-after-vesak-public",
+      "date": "2026-05-31",
+      "names": {
+        "en": "Day Following Vesak Full Moon Poya Day",
+        "si": "වෙසක් පුර පසළොස්වක පෝය දිනට පසු දිනය",
+        "ta": "வெசக் முழு நோன்மதி போயா தினத்திற்குப் அடுத்த தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2485-14"
+      },
+      "status": "active",
+      "amendments": [
+        {
+          "source": "gazette-2485-14",
+          "action": "moved",
+          "previousDate": "2026-05-02",
+          "note": "The public holiday granted for 2 May 2026 was amended to 31 May 2026."
+        }
+      ]
     },
     {
       "id": "2026-poson-poya",
