@@ -50,6 +50,8 @@ export interface HolidayData {
   schemaVersion: 1;
   /** Years with data. A year missing here is unknown, not free of holidays. */
   years: number[];
+  /** Years that a second person has not checked yet. Do not release apps with these. */
+  uncheckedYears: number[];
   sources: Source[];
   holidays: Holiday[];
   cancelledHolidays: Holiday[];
@@ -57,6 +59,7 @@ export interface HolidayData {
 
 export declare const schemaVersion: 1;
 export declare const years: readonly number[];
+export declare const uncheckedYears: readonly number[];
 export declare const sources: readonly Source[];
 /** Active holidays only, sorted by date. */
 export declare const holidays: readonly Holiday[];

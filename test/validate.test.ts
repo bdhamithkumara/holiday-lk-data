@@ -105,6 +105,12 @@ test("combine separates cancelled holidays from active ones", () => {
   assert.equal(data.cancelledHolidays.length, 1);
 });
 
+test("combine lists the years nobody has checked", () => {
+  const unchecked = sample(2100);
+  unchecked.review.checkedBy = null;
+  assert.deepEqual(combine([sample(2099), unchecked]).uncheckedYears, [2100]);
+});
+
 test("loadYears reports problems across files and refuses an empty release", () => {
   const dir = mkdtempSync(join(tmpdir(), "holiday-lk-"));
   try {

@@ -124,6 +124,7 @@ export function combine(files: YearFile[]): HolidayData {
   return {
     schemaVersion: 1,
     years: files.map((f) => f.year),
+    uncheckedYears: files.filter((f) => f.review.checkedBy === null).map((f) => f.year),
     sources: [...sources.values()],
     holidays: all.filter((h) => h.status === "active"),
     cancelledHolidays: all.filter((h) => h.status === "cancelled"),
