@@ -22,4 +22,4 @@ pnpm build   # write dist/
 
 Publishing is blocked until every year has been checked by a second person. See [CONTRIBUTING.md](CONTRIBUTING.md) to add or correct a date.
 
-The apps that use this data are in the `holiday-lk` repository.
+The apps that use this data are in the [holiday-lk](https://github.com/bdhamithkumara/holiday-lk) repository.
