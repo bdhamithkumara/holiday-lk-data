@@ -1,0 +1,395 @@
+{
+  "$schema": "../schema/year.schema.json",
+  "year": 2027,
+  "review": {
+    "enteredBy": "Claude Code (AI)",
+    "checkedBy": null
+  },
+  "sources": [
+    {
+      "id": "gazette-2493-05",
+      "type": "gazette",
+      "number": "2493/05",
+      "issued": "2026-06-16",
+      "title": "Public and Bank Holidays for the Year 2027",
+      "url": "https://www.documents.gov.lk/"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "2027-thai-pongal",
+      "date": "2027-01-15",
+      "names": {
+        "en": "Tamil Thai Pongal Day",
+        "si": "දෙමළ තෛපොංගල් දිනය",
+        "ta": "தமிழ் தைப்பொங்கல் தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-duruthu-poya",
+      "date": "2027-01-22",
+      "names": {
+        "en": "Duruthu Full Moon Poya Day",
+        "si": "දුරුතු පුර පසළොස්වක",
+        "ta": "துருது முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-independence-day",
+      "date": "2027-02-04",
+      "names": {
+        "en": "Independence Day",
+        "si": "නිදහස් සමරු දිනය",
+        "ta": "சுதந்திர தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-navam-poya",
+      "date": "2027-02-20",
+      "names": {
+        "en": "Navam Full Moon Poya Day",
+        "si": "නවම් පුර පසළොස්වක",
+        "ta": "நவம் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-maha-sivarathri",
+      "date": "2027-03-06",
+      "names": {
+        "en": "Maha Shivarathri Day",
+        "si": "මහා ශිව රාත්‍රී දිනය",
+        "ta": "மகா சிவராத்திரி தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-id-ul-fitr",
+      "date": "2027-03-10",
+      "names": {
+        "en": "Id-Ul-Fitre (Ramazan Festival Day)",
+        "si": "ඊදුල් ෆීතර් (රාමසාන් දිනය)",
+        "ta": "ஈதுல் பித்ர் (ரமழான் தினம்)"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-medin-poya",
+      "date": "2027-03-22",
+      "names": {
+        "en": "Medin Full Moon Poya Day",
+        "si": "මැදින් පුර පසළොස්වක",
+        "ta": "மெதின் முழுநோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-good-friday",
+      "date": "2027-03-26",
+      "names": {
+        "en": "Good Friday",
+        "si": "මහ සිකුරාදා දිනය",
+        "ta": "பெரிய வெள்ளி தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-new-year-eve",
+      "date": "2027-04-13",
+      "names": {
+        "en": "Day Prior to Sinhala & Tamil New Year Day",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුදු දිනට පෙර දිනය",
+        "ta": "சிங்கள, தமிழ் புத்தாண்டு தினத்திற்கு முந்திய தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-new-year",
+      "date": "2027-04-14",
+      "names": {
+        "en": "Sinhala & Tamil New Year Day",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුදු දිනය",
+        "ta": "சிங்கள, தமிழ் புத்தாண்டு தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-bak-poya",
+      "date": "2027-04-20",
+      "names": {
+        "en": "Bak Full Moon Poya Day",
+        "si": "බක් පුර පසළොස්වක",
+        "ta": "பக் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-may-day",
+      "date": "2027-05-01",
+      "names": {
+        "en": "May Day (International Workers’ Day)",
+        "si": "ලෝක කම්කරු දිනය",
+        "ta": "உலக தொழிலாளர் தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-id-ul-allah",
+      "date": "2027-05-17",
+      "names": {
+        "en": "Id-Ul-Allah (Hadji Festival Day)",
+        "si": "ඊදුල් අල්හා (හජ්ජි උත්සව දිනය)",
+        "ta": "ஈதுல் அல்ஹா (ஹஜ் பெருநாள் தினம்)"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-vesak-poya",
+      "date": "2027-05-19",
+      "names": {
+        "en": "Vesak Full Moon Poya Day",
+        "si": "වෙසක් පුර පසළොස්වක",
+        "ta": "வெசக் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-day-after-vesak",
+      "date": "2027-05-20",
+      "names": {
+        "en": "Day Following Vesak Full Moon Poya Day",
+        "si": "වෙසක් පුර පසළොස්වක පෝය දිනට පසු දිනය",
+        "ta": "வெசக் முழு நோன்மதி போயா தினத்திற்குப் அடுத்த தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-poson-poya",
+      "date": "2027-06-18",
+      "names": {
+        "en": "Poson Full Moon Poya Day",
+        "si": "පොසොන් පුර පසළොස්වක",
+        "ta": "பொசன் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-esala-poya",
+      "date": "2027-07-18",
+      "names": {
+        "en": "Esala Full Moon Poya Day",
+        "si": "ඇසළ පුර පසළොස්වක",
+        "ta": "எசல முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-milad-un-nabi",
+      "date": "2027-08-15",
+      "names": {
+        "en": "(Milad-Un-Nabi) Holy Prophet’s Birthday",
+        "si": "(මිලා-දුන්-නබි) නබි නායකතුමාගේ උපන් දිනය",
+        "ta": "(மீலாதுன் நபிஸல்) நபிகள் நாயகத்தின் ஜனன தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-nikini-poya",
+      "date": "2027-08-16",
+      "names": {
+        "en": "Nikini Full Moon Poya Day",
+        "si": "නිකිණි පුර පසළොස්වක",
+        "ta": "நிகினி முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-binara-poya",
+      "date": "2027-09-15",
+      "names": {
+        "en": "Binara Full Moon Poya Day",
+        "si": "බිනර පුර පසළොස්වක",
+        "ta": "பினர முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-vap-poya",
+      "date": "2027-10-15",
+      "names": {
+        "en": "Vap Full Moon Poya Day",
+        "si": "වප් පුර පසළොස්වක",
+        "ta": "வப் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-deepawali",
+      "date": "2027-10-28",
+      "names": {
+        "en": "Deepawali Festival Day",
+        "si": "දීපවාලී උත්සව දිනය",
+        "ta": "தீபாவளிப் பண்டிகை தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-il-poya",
+      "date": "2027-11-13",
+      "names": {
+        "en": "Il Full Moon Poya Day",
+        "si": "ඉල් පුර පසළොස්වක",
+        "ta": "இல் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-unduvap-poya",
+      "date": "2027-12-13",
+      "names": {
+        "en": "Unduvap Full Moon Poya Day",
+        "si": "උඳුවප් පුර පසළොස්වක",
+        "ta": "உதுவப் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2027-christmas",
+      "date": "2027-12-25",
+      "names": {
+        "en": "Christmas Day",
+        "si": "නත්තල් උත්සව දිනය",
+        "ta": "நத்தார் பண்டிகை தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2493-05",
+        "bank": "gazette-2493-05"
+      },
+      "status": "active"
+    }
+  ]
+}
