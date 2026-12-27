@@ -1,0 +1,410 @@
+{
+  "$schema": "../schema/year.schema.json",
+  "year": 2026,
+  "review": {
+    "enteredBy": "Claude Code (AI)",
+    "checkedBy": null
+  },
+  "sources": [
+    {
+      "id": "gazette-2438-22",
+      "type": "gazette",
+      "number": "2438/22",
+      "issued": "2025-05-27",
+      "title": "Public and Bank Holidays for the Year 2026",
+      "url": "https://documents.gov.lk/view/extra-gazettes/2025/5/2438-22_E.pdf"
+    }
+  ],
+  "holidays": [
+    {
+      "id": "2026-duruthu-poya",
+      "date": "2026-01-03",
+      "names": {
+        "en": "Duruthu Full Moon Poya Day",
+        "si": "දුරුතු පුර පසළොස්වක",
+        "ta": "துருது முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-thai-pongal",
+      "date": "2026-01-15",
+      "names": {
+        "en": "Tamil Thai Pongal Day",
+        "si": "දෙමළ තෛපොංගල් දිනය",
+        "ta": "தமிழ் தைப்பொங்கல் தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-navam-poya",
+      "date": "2026-02-01",
+      "names": {
+        "en": "Navam Full Moon Poya Day",
+        "si": "නවම් පුර පසළොස්වක",
+        "ta": "நவம் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-independence-day",
+      "date": "2026-02-04",
+      "names": {
+        "en": "Independence Day",
+        "si": "නිදහස් සමරු දිනය",
+        "ta": "சுதந்திர தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-maha-sivarathri",
+      "date": "2026-02-15",
+      "names": {
+        "en": "Maha Sivarathri Day",
+        "si": "මහ සිව රාත්‍රී දිනය",
+        "ta": "மகா சிவராத்திரி தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-medin-poya",
+      "date": "2026-03-02",
+      "names": {
+        "en": "Medin Full Moon Poya Day",
+        "si": "මැදින් පුර පසළොස්වක",
+        "ta": "மெதின் முழுநோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-id-ul-fitr",
+      "date": "2026-03-21",
+      "names": {
+        "en": "Id-Ul-Fitre (Ramazan Festival Day)",
+        "si": "ඊදුල් ෆීතර් (රාමසාන් දිනය)",
+        "ta": "ஈதுல் பித்ர் (ரமழான் தினம்)"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-bak-poya",
+      "date": "2026-04-01",
+      "names": {
+        "en": "Bak Full Moon Poya Day",
+        "si": "බක් පුර පසළොස්වක",
+        "ta": "பக் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-good-friday",
+      "date": "2026-04-03",
+      "names": {
+        "en": "Good Friday",
+        "si": "මහ සිකුරාදා දිනය",
+        "ta": "பெரிய வெள்ளி தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-new-year-eve",
+      "date": "2026-04-13",
+      "names": {
+        "en": "Day Prior to Sinhala & Tamil New Year Day",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුදු දිනට පෙර දිනය",
+        "ta": "சிங்கள, தமிழ் புத்தாண்டு தினத்திற்கு முந்திய தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-new-year",
+      "date": "2026-04-14",
+      "names": {
+        "en": "Sinhala & Tamil New Year Day",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුදු දිනය",
+        "ta": "சிங்கள, தமிழ் புத்தாண்டு தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-vesak-poya",
+      "date": "2026-05-01",
+      "names": {
+        "en": "Vesak Full Moon Poya Day",
+        "si": "වෙසක් පුර පසළොස්වක",
+        "ta": "வெசக் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-may-day",
+      "date": "2026-05-01",
+      "names": {
+        "en": "May Day (International Workers’ Day)",
+        "si": "ලෝක කම්කරු දිනය",
+        "ta": "உலக தொழிலாளர் தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-day-after-vesak",
+      "date": "2026-05-02",
+      "names": {
+        "en": "Day Following Vesak Full Moon Poya Day",
+        "si": "වෙසක් පුර පසළොස්වක පෝය දිනට පසු දිනය",
+        "ta": "வெசக் முழு நோன்மதி போயா தினத்திற்குப் அடுத்த தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-id-ul-allah",
+      "date": "2026-05-28",
+      "names": {
+        "en": "Id-Ul-Allah (Hadji Festival Day)",
+        "si": "ඊදුල් අල්හා (හජ්ජි උත්සව දිනය)",
+        "ta": "ஈதுல் அழ்ஹா (ஹஜ் பெருநாள் தினம்)"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-adhi-poson-poya",
+      "date": "2026-05-30",
+      "names": {
+        "en": "Adhi Poson Full Moon Poya Day",
+        "si": "අධි පොසොන් පුර පසළොස්වක",
+        "ta": "அதி பொசன் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-poson-poya",
+      "date": "2026-06-29",
+      "names": {
+        "en": "Poson Full Moon Poya Day",
+        "si": "පොසොන් පුර පසළොස්වක",
+        "ta": "பொசன் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-esala-poya",
+      "date": "2026-07-29",
+      "names": {
+        "en": "Esala Full Moon Poya Day",
+        "si": "ඇසළ පුර පසළොස්වක",
+        "ta": "எசல முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-milad-un-nabi",
+      "date": "2026-08-26",
+      "names": {
+        "en": "Milad-Un-Nabi (Holy Prophet’s Birthday)",
+        "si": "(මිලා-දුන්-නබි) නබි නායකතුමාගේ උපන් දිනය",
+        "ta": "(மீலாதுன் நபி) நபிகள் நாயகத்தின் பிறந்த தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-nikini-poya",
+      "date": "2026-08-27",
+      "names": {
+        "en": "Nikini Full Moon Poya Day",
+        "si": "නිකිණි පුර පසළොස්වක",
+        "ta": "நிகினி முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-binara-poya",
+      "date": "2026-09-26",
+      "names": {
+        "en": "Binara Full Moon Poya Day",
+        "si": "බිනර පුර පසළොස්වක",
+        "ta": "பினர முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-vap-poya",
+      "date": "2026-10-25",
+      "names": {
+        "en": "Vap Full Moon Poya Day",
+        "si": "වප් පුර පසළොස්වක",
+        "ta": "வப் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-deepawali",
+      "date": "2026-11-08",
+      "names": {
+        "en": "Deepawali Festival Day",
+        "si": "දීපවාලි උත්සව දිනය",
+        "ta": "தீபாவளிப் பண்டிகை தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-il-poya",
+      "date": "2026-11-24",
+      "names": {
+        "en": "Il Full Moon Poya Day",
+        "si": "ඉල් පුර පසළොස්වක",
+        "ta": "இல் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-unduvap-poya",
+      "date": "2026-12-23",
+      "names": {
+        "en": "Unduvap Full Moon Poya Day",
+        "si": "උඳුවප් පුර පසළොස්වක",
+        "ta": "உதுவப் முழு நோன்மதி போயா தினம்"
+      },
+      "poya": true,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    },
+    {
+      "id": "2026-christmas",
+      "date": "2026-12-25",
+      "names": {
+        "en": "Christmas Day",
+        "si": "නත්තල් උත්සව දිනය",
+        "ta": "நத்தார் பண்டிகை தினம்"
+      },
+      "poya": false,
+      "categories": {
+        "public": "gazette-2438-22",
+        "bank": "gazette-2438-22"
+      },
+      "status": "active"
+    }
+  ]
+}
