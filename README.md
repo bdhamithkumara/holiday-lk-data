@@ -2,7 +2,7 @@
 
 Sri Lankan public, bank, mercantile and Poya holidays in English, Sinhala and Tamil. Every entry names the Gazette or Labour Department notice it comes from.
 
-**Status:** public and bank holidays for 2026 and 2027 are entered, but a second person has not checked them yet.
+**Status:** public and bank holidays for 2026 and 2027 are entered. A second person has checked 2027, but not 2026.
 
 Known gaps:
 
