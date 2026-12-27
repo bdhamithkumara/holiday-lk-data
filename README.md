@@ -2,7 +2,12 @@
 
 Sri Lankan public, bank, mercantile and Poya holidays in English, Sinhala and Tamil. Every entry names the Gazette or Labour Department notice it comes from.
 
-**Status:** there is no holiday data yet. The schema and checks are ready.
+**Status:** public and bank holidays for 2026 and 2027 are entered, but a second person has not checked them yet.
+
+Known gaps:
+
+- Mercantile holidays are missing until we have the official Labour Department list.
+- Gazette 2485/14 (April 2026) is reported to move the public holiday for the day after Vesak 2026. It is not applied, because we have not read it yet.
 
 ## Commands
 
